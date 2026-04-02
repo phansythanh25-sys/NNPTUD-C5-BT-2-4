@@ -1,0 +1,2 @@
+This is a test file for messaging system.
+Created for testing file transfer between users.
